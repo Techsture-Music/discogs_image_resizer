@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+.venv/
+
+# Photos and converted output
+*.heic
+*.HEIC
+*.heif
+*.HEIF
+*.jpg
+*.JPG
+discogs/
